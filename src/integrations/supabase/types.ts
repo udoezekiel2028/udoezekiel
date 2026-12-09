@@ -17,19 +17,20 @@ export type Database = {
       form_submissions: {
         Row: {
           created_at: string
-          fields: Json
+          fields: NonNullable<Json>
           id: string
           page: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          fields: Json
+          fields: NonNullable<Json>
           id?: string
           page: string
         }
         Update: {
           created_at?: string
-          fields?: Json
+          fields?: NonNullable<Json>
           id?: string
           page?: string
         }
@@ -54,6 +55,7 @@ export type Database = {
           transaction_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents?: number | null
           created_at?: string
@@ -98,6 +100,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
