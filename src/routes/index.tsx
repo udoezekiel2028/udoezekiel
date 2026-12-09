@@ -3,16 +3,17 @@ import { HomeContent } from "@/components/site/home-sections";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Udo Ezekiel | Freelance Website Designer in Lagos, Nigeria" },
+      { title: "Udo Ezekiel | Web Design, eCommerce & Digital Platforms" },
       {
         name: "description",
         content:
-          "Get more customers with a website designed to grow your business. Mobile responsive, SEO optimized websites by Udo Ezekiel in Lagos.",
+          "Udo Ezekiel designs and develops high-performing websites, eCommerce stores, and online learning platforms that help businesses attract customers and scale.",
       },
-      { property: "og:title", content: "Udo Ezekiel | Website Designer in Lagos" },
+      { property: "og:title", content: "Udo Ezekiel | Web Design, eCommerce & Digital Platforms" },
       {
         property: "og:description",
-        content: "Websites that look great on every device and are built to be found on Google.",
+        content:
+          "High-performing websites, eCommerce stores, and online learning platforms built to help businesses attract customers and grow.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
